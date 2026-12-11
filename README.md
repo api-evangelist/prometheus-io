@@ -100,17 +100,11 @@ Everything profiled for Prometheus is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/prometheus-io/](https://apis.io/graphqls/prometheus-io/prometheus-io-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Prometheus Io Agentic Access](https://apis.io/agentic-access/prometheus-io/prometheus-io-agentic-access/)
+- [Prometheus Agentic Access](https://apis.io/agentic-access/prometheus-io/prometheus-io-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -164,6 +158,29 @@ Postman and Open Collection request collections.
 - [Alertmanager admin targets API](https://apis.io/collections/prometheus-io/open-prometheus-io-targets-api/)
 - [Prometheus API](https://apis.io/collections/prometheus-io/open-prometheus-server-api/)
 
+#### Overlays (18)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Prometheus Admin Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-admin-api-phrasing-overlay/)
+- [Prometheus Alert Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-alert-api-phrasing-overlay/)
+- [Prometheus Alertgroup Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-alertgroup-api-phrasing-overlay/)
+- [Prometheus Alerts Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-alerts-api-phrasing-overlay/)
+- [Prometheus Features Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-features-api-phrasing-overlay/)
+- [Prometheus General Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-general-api-phrasing-overlay/)
+- [Prometheus Labels Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-labels-api-phrasing-overlay/)
+- [Prometheus Metadata Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-metadata-api-phrasing-overlay/)
+- [Prometheus Notifications Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-notifications-api-phrasing-overlay/)
+- [Prometheus Otlp Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-otlp-api-phrasing-overlay/)
+- [Prometheus Query Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-query-api-phrasing-overlay/)
+- [Prometheus Receiver Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-receiver-api-phrasing-overlay/)
+- [Prometheus Remote Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-remote-api-phrasing-overlay/)
+- [Prometheus Rules Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-rules-api-phrasing-overlay/)
+- [Prometheus Series Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-series-api-phrasing-overlay/)
+- [Prometheus Silence Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-silence-api-phrasing-overlay/)
+- [Prometheus Status Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-status-api-phrasing-overlay/)
+- [Prometheus Targets Api Phrasing Overlay](https://apis.io/overlays/prometheus-io/prometheus-io-targets-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -171,11 +188,12 @@ Spectral rulesets for the provider's contracts.
 - [Prometheus — jsonschema rules](https://apis.io/rules/prometheus-io/prometheus-io-jsonschema-spectral-rules/)
 - [Prometheus API Rules](https://apis.io/rules/prometheus-io/prometheus-io-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Prometheus Io Domain Security](https://apis.io/security/prometheus-io/prometheus-io-domain-security/)
+- [Prometheus Authentication](https://apis.io/security/prometheus-io/prometheus-io-authentication/)
+- [Prometheus Domain Security](https://apis.io/security/prometheus-io/prometheus-io-domain-security/)
 
 ## Where to find this API
 
@@ -183,25 +201,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.prometheus.io/)
 - [Documentation](https://prometheus.io/docs/introduction/overview/)
+- [Getting started](https://prometheus.io/docs/prometheus/latest/getting_started)
 - [Changelog](https://github.com/prometheus/prometheus/releases)
 - [Blog](https://prometheus.io/blog/)
 - [Security](https://github.com/prometheus/prometheus/security/policy)
 - [Terms of service](https://github.com/cncf/foundation/blob/main/charter.md)
+- [GitHub](https://github.com/prometheus)
 
 ## API Evangelist rating
 
-**Kin Score 35.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 37.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 56.3 |
+| Contract quality | 63.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 31.6 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 10.5 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 23.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -211,7 +231,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
@@ -224,6 +244,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
